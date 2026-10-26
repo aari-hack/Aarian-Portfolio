@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Aarian Kumar Portfolio</title>
+  <meta name="description" content="Aarian Kumar is a Full-Stack .NET Developer &amp; AI Automation Engineer building modern web applications, ERP solutions, business software, AI agents, and intelligent automation systems." />
+  <meta name="author" content="Aarian Kumar" />
+  <meta name="theme-color" content="#0a0c10" />
+  <meta name="color-scheme" content="dark light" />
+
+  <!-- Open Graph. After deploying, replace YOUR-DOMAIN with your real domain. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Aarian Kumar | Full-Stack .NET Developer &amp; AI Automation Engineer" />
+  <meta property="og:description" content="Building modern web applications, business systems, ERP solutions, AI agents, and intelligent automation for real-world problems." />
+  <meta property="og:image" content="https://YOUR-DOMAIN/assets/images/profile-hd.jpg" />
+  <meta property="og:url" content="https://YOUR-DOMAIN/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Aarian Kumar | Full-Stack .NET Developer &amp; AI Automation Engineer" />
+  <meta name="twitter:description" content="Web applications, business systems, ERP solutions, AI agents and automation." />
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Sora:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="preload" as="image" href="assets/images/profile-hd.jpg" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    document.documentElement.classList.add("js");
+    try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Intro loader (short, hides itself) -->
+  <div class="loader" aria-hidden="true">
+    <span class="loader__half loader__half--top"></span>
+    <span class="loader__half loader__half--bottom"></span>
+    <div class="loader__inner">
+      <span class="loader__logo">
+        <svg class="mark mark--loader" viewBox="0 0 48 48" aria-hidden="true">
+          <path class="mark__hex" d="M24 3 42 13.5v21L24 45 6 34.5v-21z" />
+          <path class="mark__code" d="M19 18l-6 6 6 6M29 18l6 6-6 6M26.5 15.5l-5 17" />
+          <circle class="mark__node" cx="24" cy="3" r="2.2" /><circle class="mark__node" cx="42" cy="34.5" r="2.2" /><circle class="mark__node" cx="6" cy="34.5" r="2.2" />
+        </svg>
+        <span class="loader__orbit"><i></i></span>
+      </span>
+      <span class="loader__text mono"><span class="loader__typed" id="loaderTyped">booting portfolio</span><span class="loader__caret"></span></span>
+      <span class="loader__bar"><i></i></span>
+      <span class="loader__pct mono" id="loaderPct">00%</span>
+    </div>
+  </div>
+
+  <div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+  <div class="cursor is-hidden" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"></span></div>
+
+  <!-- ============================== HEADER ============================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container site-header__inner">
+      <a href="#home" class="brand" aria-label="Aarian Kumar, back to top">
+        <span class="brand__logo" aria-hidden="true">
+          <svg class="mark" viewBox="0 0 48 48" aria-hidden="true">
+          <path class="mark__hex" d="M24 3 42 13.5v21L24 45 6 34.5v-21z" />
+          <path class="mark__code" d="M19 18l-6 6 6 6M29 18l6 6-6 6M26.5 15.5l-5 17" />
+          <circle class="mark__node" cx="24" cy="3" r="2.2" /><circle class="mark__node" cx="42" cy="34.5" r="2.2" /><circle class="mark__node" cx="6" cy="34.5" r="2.2" />
+        </svg>
+          <span class="brand__status"></span>
+        </span>
+        <span class="brand__name">Aarian Kumar</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#home">Home</a></li>
+          <li><a class="nav__link" href="#about">About</a></li>
+          <li><a class="nav__link" href="#skills">Skills</a></li>
+          <li><a class="nav__link" href="#journey">Journey</a></li>
+          <li><a class="nav__link" href="#projects">Projects</a></li>
+          <li><a class="nav__link" href="#services">Services</a></li>
+          <li><a class="nav__link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode" title="Toggle light / dark mode">
+        <i data-icon="sun"></i><i data-icon="moon"></i>
+      </button>
+
+      <a href="#contact" class="nav-cta"><span class="status-dot" aria-hidden="true"></span>Let's talk</a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+        <span class="menu-toggle__line"></span>
+        <span class="menu-toggle__line"></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu__inner container">
+      <p class="label">Menu</p>
+      <nav aria-label="Mobile">
+        <ol class="mobile-menu__list">
+          <li><a href="#home"><span>01</span>Home</a></li>
+          <li><a href="#about"><span>02</span>About</a></li>
+          <li><a href="#skills"><span>03</span>Skills</a></li>
+          <li><a href="#journey"><span>04</span>Journey</a></li>
+          <li><a href="#projects"><span>05</span>Projects</a></li>
+          <li><a href="#services"><span>06</span>Services</a></li>
+          <li><a href="#contact"><span>07</span>Contact</a></li>
+        </ol>
+      </nav>
+      <div class="mobile-menu__foot">
+        <a href="mailto:ar5619866@gmail.com" class="icon-link"><i data-icon="mail"></i>ar5619866@gmail.com</a>
+        <div class="mobile-menu__social">
+          <a href="https://www.linkedin.com/in/aarian-kumar-8a821a203/" target="_blank" rel="noopener noreferrer" class="icon-link"><i data-icon="linkedin"></i>LinkedIn</a>
+          <a href="https://github.com/aari-hack" target="_blank" rel="noopener noreferrer" class="icon-link"><i data-icon="github"></i>GitHub</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__grid"></div>
+        <div class="hero__spot"></div>
+      </div>
+      <p class="hero__ghost" aria-hidden="true">AARIAN</p>
+
+      <div class="container hero__layout">
+        <div class="hero__head">
+          <p class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Available for opportunities and client work
+          </p>
+
+          <h1 class="hero__title" id="hero-title">
+            <span class="line"><span class="line__inner">Aarian Kumar</span></span>
+          </h1>
+
+          <p class="hero__role">
+            Full-Stack .NET Developer <span class="amp">&amp;</span> AI Automation Engineer
+          </p>
+
+          <p class="hero__rotator" aria-live="off">
+            <span class="mono">I build</span>
+            <span class="rotator" id="rotator" data-words="Web applications|Business software|ERP solutions|AI agents|Automation workflows">Web applications</span>
+          </p>
+        </div>
+
+        <figure class="hero__visual">
+          <div class="portrait" id="portrait">
+            <span class="portrait__corner portrait__corner--tl" aria-hidden="true"></span>
+            <span class="portrait__corner portrait__corner--tr" aria-hidden="true"></span>
+            <span class="portrait__corner portrait__corner--bl" aria-hidden="true"></span>
+            <span class="portrait__corner portrait__corner--br" aria-hidden="true"></span>
+            <div class="portrait__frame">
+              <!-- Profile photo: replace assets/images/profile-hd.jpg to change it -->
+              <img src="assets/images/profile-hd.jpg" alt="Aarian Kumar, wearing glasses and a black polo shirt, arms crossed" width="1600" height="1600" fetchpriority="high" decoding="async" />
+              <span class="portrait__scan" aria-hidden="true"></span>
+            </div>
+            <span class="portrait__tag" aria-hidden="true"><i data-icon="code"></i>C# · .NET · React · n8n</span>
+          </div>
+        </figure>
+
+        <div class="hero__body">
+          <p class="hero__lead">
+            Building modern web applications, business systems, ERP solutions, AI agents, and intelligent automation for real-world problems.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary magnetic">
+              <span>View My Work</span><i data-icon="arrow"></i>
+            </a>
+            <a href="#contact" class="btn btn--ghost magnetic"><span>Let's Work Together</span></a>
+            <!-- CV: place your PDF at assets/Aarian-Kumar-CV.pdf (path also in script.js → CONFIG.cvPath) -->
+            <a href="assets/Aarian-Kumar-CV.pdf" class="btn btn--text" data-cv download="Aarian-Kumar-CV.pdf">
+              <i data-icon="download"></i><span>Download CV</span>
+            </a>
+          </div>
+
+          <ul class="hero__social" aria-label="Social links">
+            <li><a href="https://www.linkedin.com/in/aarian-kumar-8a821a203/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)"><i data-icon="linkedin"></i>LinkedIn</a></li>
+            <li><a href="https://github.com/aari-hack" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)"><i data-icon="github"></i>GitHub</a></li>
+            <li><a href="mailto:ar5619866@gmail.com"><i data-icon="mail"></i>Email</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tools strip (logos rendered from CONFIG.marquee in script.js) -->
+    <div class="marquee" aria-label="Tools and technologies I use">
+      <div class="marquee__track" id="marquee"></div>
+    </div>
+
+    <!-- ============================== ABOUT ============================== -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="label reveal"><span class="label__num">01</span> About</p>
+          <h2 class="section-title split" id="about-title">Software first, built around how businesses actually work.</h2>
+        </header>
+
+        <div class="about__grid">
+          <div class="about__lead reveal">
+            <p class="lead-xl">
+              I'm a software developer focused on <em>full-stack web development</em>, <em>.NET</em>, <em>business software</em> and <em>AI automation</em>.
+            </p>
+            <p class="body-copy">
+              Most of my work is practical: database-driven applications, ERP and business systems, and workflows that remove repetitive manual steps. I build with C#, ASP.NET Core and Entity Framework, use React and JavaScript on the front end, write Python when it fits the job, and connect systems to LLM APIs, AI agents and n8n automations.
+            </p>
+            <p class="body-copy">
+              Outside of code, I run my own print and customization brand, <strong>AR. Graphics</strong>, which I have been building for more than four years. I also train students in graphic design, and I take on design and video work for clients locally and internationally. I'm currently working with clients on both development and creative projects.
+            </p>
+          </div>
+
+          <aside class="about__layers reveal" style="--d:.1s" aria-label="Focus areas">
+            <div class="layer layer--primary">
+              <p class="layer__label"><span>Primary focus</span><i data-icon="code"></i></p>
+              <ul>
+                <li><i data-icon="server"></i>Full-stack web development</li>
+                <li><i data-icon="code"></i>.NET / C# development</li>
+                <li><i data-icon="building"></i>ERP &amp; business software</li>
+                <li><i data-icon="database"></i>Database-driven applications</li>
+                <li><i data-icon="bot"></i>AI agents &amp; automation</li>
+              </ul>
+            </div>
+            <div class="layer layer--secondary">
+              <p class="layer__label"><span>Also do</span><i data-icon="palette"></i></p>
+              <ul>
+                <li><i data-icon="layout"></i>WordPress &amp; Elementor</li>
+                <li><i data-icon="cart"></i>Shopify stores</li>
+                <li><i data-icon="pen"></i>Graphic design</li>
+                <li><i data-icon="video"></i>Video shoot &amp; edit</li>
+                <li><i data-icon="printer"></i>Printing &amp; customization</li>
+                <li><i data-icon="figma"></i>UI / UX in Figma</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+
+        <div class="languages reveal" aria-labelledby="lang-title">
+          <p class="label" id="lang-title"><i data-icon="languages"></i> Languages</p>
+          <ul class="languages__list">
+            <li><span class="languages__code mono">EN</span><span class="languages__name">English</span></li>
+            <li><span class="languages__code mono">UR</span><span class="languages__name">Urdu</span></li>
+            <li><span class="languages__code mono">SD</span><span class="languages__name">Sindhi</span></li>
+            <li><span class="languages__code mono">DE</span><span class="languages__name">German <small>Beginner</small></span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== SKILLS ============================== -->
+    <section class="section skills" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="label reveal"><span class="label__num">02</span> Stack &amp; Skills</p>
+          <h2 class="section-title split" id="skills-title">The tools I build with.</h2>
+        </header>
+        <!-- Rendered from CONFIG.skills in script.js -->
+        <div class="stack" id="stack"></div>
+
+      </div>
+    </section>
+
+
+    <!-- ============================== JOURNEY ============================== -->
+    <section class="section journey" id="journey" aria-labelledby="journey-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="label reveal"><span class="label__num">03</span> Journey</p>
+          <h2 class="section-title split" id="journey-title">What I do and where it's heading.</h2>
+        </header>
+
+        <div class="journey__grid">
+          <!-- Rendered from CONFIG.journey in script.js -->
+          <ol class="timeline" id="timeline"></ol>
+
+          <div class="journey__side">
+          <aside class="education reveal" aria-labelledby="education-title">
+            <p class="label" id="education-title"><i data-icon="graduation"></i> Education</p>
+            <!-- Rendered from CONFIG.education in script.js -->
+            <ul class="education__list" id="education"></ul>
+          </aside>
+
+          <aside class="recognition reveal" style="--d:.08s" aria-labelledby="recognition-title">
+            <p class="label" id="recognition-title"><i data-icon="award"></i> Recognition</p>
+            <!-- Rendered from CONFIG.recognition in script.js -->
+            <ul class="recognition__list" id="recognition"></ul>
+          </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== PROJECTS ============================== -->
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head section-head--split">
+          <div>
+            <p class="label reveal"><span class="label__num">04</span> Selected Work</p>
+            <h2 class="section-title split" id="projects-title">Live projects and what's next.</h2>
+          </div>
+          <div class="filters reveal" id="filters" role="group" aria-label="Filter projects"></div>
+        </header>
+
+        <!-- Rendered from CONFIG.projects in script.js -->
+        <div class="project-list" id="projectList"></div>
+        <p class="filters__empty" id="filtersEmpty" role="status" hidden>No projects in this category yet.</p>
+
+        <!-- Rendered from CONFIG.moreProjects in script.js -->
+        <div class="more-work reveal" aria-labelledby="more-title">
+          <div class="more-work__head">
+            <p class="label" id="more-title"><i data-icon="layers"></i> More Work</p>
+            <p class="more-work__intro">WordPress builds, client websites, university and software projects.</p>
+          </div>
+          <ul class="more-work__list" id="moreWork"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== SERVICES ============================== -->
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="label reveal"><span class="label__num">05</span> Services</p>
+          <h2 class="section-title split" id="services-title">What I can build for you.</h2>
+        </header>
+
+        <ol class="services__grid">
+          <li class="service reveal"><span class="service__icon"><i data-icon="server"></i></span><h3>Full-Stack Web Development</h3><p>Complete web applications: interface, API and database, built to be maintained.</p></li>
+          <li class="service reveal" style="--d:.05s"><span class="service__icon"><i data-icon="code"></i></span><h3>.NET / C# Development</h3><p>ASP.NET Core applications and APIs with Entity Framework and SQL databases.</p></li>
+          <li class="service reveal" style="--d:.1s"><span class="service__icon"><i data-icon="briefcase"></i></span><h3>Business Software</h3><p>Internal tools and systems that fit the way a team already operates.</p></li>
+          <li class="service reveal"><span class="service__icon"><i data-icon="building"></i></span><h3>ERP Solutions</h3><p>Modules for records, inventory, operations and reporting in one connected system.</p></li>
+          <li class="service reveal" style="--d:.05s"><span class="service__icon"><i data-icon="bot"></i></span><h3>AI Agent Development</h3><p>Agents built on LLM APIs that answer, classify and take defined actions.</p></li>
+          <li class="service reveal" style="--d:.1s"><span class="service__icon"><i data-icon="sparkles"></i></span><h3>AI Automation</h3><p>Adding language models to existing processes where they remove manual work.</p></li>
+          <li class="service reveal"><span class="service__icon"><i data-icon="workflow"></i></span><h3>Workflow Automation</h3><p>n8n workflows that connect apps, move data and trigger the next step.</p></li>
+          <li class="service reveal" style="--d:.05s"><span class="service__icon"><i data-icon="printer"></i></span><h3>Startup Branding &amp; Print</h3><p>Complete graphic design for your startup, from logo and branding to printing and on-site pasting, all handled for you.</p></li>
+          <li class="service reveal" style="--d:.1s"><span class="service__icon"><i data-icon="database"></i></span><h3>Database-driven Applications</h3><p>Well structured data models with MySQL / SQL and the applications around them.</p></li>
+        </ol>
+
+        <div class="services__secondary">
+          <p class="label reveal">Also available</p>
+          <ul class="stagger">
+            <li><i data-icon="layout"></i>WordPress &amp; Elementor</li>
+            <li><i data-icon="cart"></i>Shopify / E-commerce</li>
+            <li><i data-icon="pen"></i>Graphic Design &amp; Branding</li>
+            <li><i data-icon="figma"></i>UI / UX Design</li>
+            <li><i data-icon="camera"></i>Video Shooting</li>
+            <li><i data-icon="video"></i>Video Editing &amp; Reels</li>
+            <li><i data-icon="printer"></i>Printing &amp; Customization</li>
+            <li><i data-icon="megaphone"></i>Marketing Material</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CONTACT ============================== -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <p class="label reveal"><span class="label__num">06</span> Contact</p>
+        <h2 class="contact__title split" id="contact-title">Have a problem worth building a solution for?</h2>
+        <p class="contact__lead reveal">Whether it's a web application, business system, ERP solution, AI agent, or automation workflow, let's build something useful.</p>
+
+        <div class="contact__mail reveal">
+          <a href="mailto:ar5619866@gmail.com" class="contact__email">
+            <span>ar5619866@gmail.com</span><i data-icon="arrow"></i>
+          </a>
+          <button type="button" class="copy-btn" data-copy="ar5619866@gmail.com"><i data-icon="copy"></i><span>Copy email</span></button>
+        </div>
+
+        <ul class="contact__grid stagger">
+          <li><a href="https://wa.me/923247981580" target="_blank" rel="noopener noreferrer" class="is-whatsapp"><span class="contact__icon"><i data-icon="whatsapp"></i></span><span><small class="label">WhatsApp</small>+92 324 7981580</span><span class="sr-only">(opens WhatsApp)</span></a></li>
+          <li><a href="tel:+923043507250"><span class="contact__icon"><i data-icon="phone"></i></span><span><small class="label">Phone</small>+92 304 3507250</span></a></li>
+          <li><a href="https://www.linkedin.com/in/aarian-kumar-8a821a203/" target="_blank" rel="noopener noreferrer"><span class="contact__icon"><i data-icon="linkedin"></i></span><span><small class="label">LinkedIn</small>Aarian Kumar</span><span class="sr-only">(opens in a new tab)</span></a></li>
+          <li><a href="https://github.com/aari-hack" target="_blank" rel="noopener noreferrer"><span class="contact__icon"><i data-icon="github"></i></span><span><small class="label">GitHub</small>@aari-hack</span><span class="sr-only">(opens in a new tab)</span></a></li>
+          <li data-behance-slot hidden></li>
+          <li><a href="https://www.instagram.com/ar.graphics4/" target="_blank" rel="noopener noreferrer" class="is-instagram"><span class="contact__icon"><i data-icon="instagram"></i></span><span><small class="label">AR. Graphics</small>@ar.graphics4</span><span class="sr-only">(Instagram, opens in a new tab)</span></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <p class="footer__name">Aarian Kumar</p>
+          <p class="footer__role">Full-Stack .NET Developer &amp; AI Automation Engineer</p>
+        </div>
+        <nav aria-label="Footer">
+          <ul class="footer__nav">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#journey">Journey</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <ul class="footer__social">
+          <li><a href="https://www.linkedin.com/in/aarian-kumar-8a821a203/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)"><i data-icon="linkedin"></i></a></li>
+          <li><a href="https://github.com/aari-hack" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)"><i data-icon="github"></i></a></li>
+          <li><a href="https://www.instagram.com/ar.graphics4/" target="_blank" rel="noopener noreferrer" aria-label="AR. Graphics on Instagram (opens in a new tab)"><i data-icon="instagram"></i></a></li>
+          <li data-behance-footer hidden></li>
+          <li><a href="mailto:ar5619866@gmail.com" aria-label="Email"><i data-icon="mail"></i></a></li>
+        </ul>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 Aarian Kumar. All rights reserved.</p>
+        <a href="#home" class="to-top">Back to top <i data-icon="arrowUp"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
