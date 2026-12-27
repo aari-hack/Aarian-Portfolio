@@ -15,7 +15,7 @@ const SITE = {
     ["Development", "Robust back ends, refined interfaces.", [["C# / .NET","csharp"],["ASP.NET Core","dotnetcore"],["Entity Framework","","database"],["PostgreSQL","postgresql"],["SQL / MySQL","mysql"],["React","react"],["JavaScript","javascript"],["Node.js","nodejs"],["Python","python"],["REST APIs","","plug"]]],
     ["AI & Automation", "Intelligence applied to routine work.", [["AI Agents","","bot"],["n8n Workflows","","workflow"],["LLM APIs","","cpu"],["Prompt Engineering","","terminal"]]],
     ["Business & Web", "Daily operations and online storefronts.", [["ERP Systems","","building"],["WordPress","wordpress"],["Shopify","","cart"]]],
-    ["Design & Video", "Visual identity, from print to screen.", [["Photoshop","photoshop"],["Illustrator","illustrator"],["Premiere Pro","premiere"],["After Effects","aftereffects"],["Branding & Print","","printer"]]]
+    ["Design & Video", "Visual identity, from print to screen.", [["Photoshop","photoshop"],["Illustrator","illustrator"],["Premiere Pro","premiere"],["After Effects","aftereffects"],["CapCut","","capcut"],["Branding & Print","","printer"]]]
   ],
   journey: [
     ["Sep 2026 to Present","Co-Founder","Trioverse.solutions","A tech company delivering design, video editing and digital services."],
@@ -82,6 +82,7 @@ const ICONS = {
   pen: '<path d="M12 19l7-7 3 3-7 7z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18z"/><path d="M2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/>',
   palette: '<circle cx="13.5" cy="6.5" r="1"/><circle cx="17.5" cy="10.5" r="1"/><circle cx="8.5" cy="7.5" r="1"/><circle cx="6.5" cy="12.5" r="1"/><path d="M12 2a10 10 0 0 0 0 20c1 0 1.7-.8 1.7-1.7 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.8-1.7 1.7-1.7H17a5 5 0 0 0 5-5c0-4.8-4.5-8.4-10-8.4z"/>',
   figma: '<path d="M8.5 2h7a3.5 3.5 0 0 1 0 7h-7a3.5 3.5 0 0 1 0-7zM8.5 9H12v7H8.5a3.5 3.5 0 0 1 0-7zM12 9h3.5a3.5 3.5 0 1 1 0 7H12zM8.5 16H12v3.5A3.5 3.5 0 1 1 8.5 16z"/>',
+  capcut: '<path d="M21 4l-5 2H5a2 2 0 0 0-2 2v1l18 8M21 20l-5-2H5a2 2 0 0 1-2-2v-1l18-8"/>',
   video: '<rect x="2" y="6" width="14" height="12" rx="2"/><path d="m22 8-6 4 6 4z"/>',
   camera: '<path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3.5"/>',
   printer: '<path d="M6 9V2h12v7"/><rect x="6" y="14" width="12" height="8" rx="1"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>',
