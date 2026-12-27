@@ -15,7 +15,7 @@ const SITE = {
     ["Development", "Robust back ends, refined interfaces.", [["C# / .NET","csharp"],["ASP.NET Core","dotnetcore"],["Entity Framework","","database"],["PostgreSQL","postgresql"],["SQL / MySQL","mysql"],["React","react"],["JavaScript","javascript"],["Node.js","nodejs"],["Python","python"],["REST APIs","","plug"]]],
     ["AI & Automation", "Intelligence applied to routine work.", [["AI Agents","","bot"],["n8n Workflows","","workflow"],["LLM APIs","","cpu"],["Prompt Engineering","","terminal"]]],
     ["Business & Web", "Daily operations and online storefronts.", [["ERP Systems","","building"],["WordPress","wordpress"],["Shopify","","cart"]]],
-    ["Design & Video", "Visual identity, from print to screen.", [["Photoshop","photoshop"],["Illustrator","illustrator"],["Premiere Pro","premiere"],["After Effects","aftereffects"],["CapCut","","capcut"],["Branding & Print","","printer"]]]
+    ["Design & Video", "Visual identity, from screen to print.", [["Photoshop","photoshop"],["Illustrator","illustrator"],["Premiere Pro","premiere"],["After Effects","aftereffects"],["CapCut","","capcut"],["Branding & Print","","printer"]]]
   ],
   journey: [
     ["Sep 2026 to Present","Co-Founder","Trioverse.solutions","A tech company delivering design, video editing and digital services."],
