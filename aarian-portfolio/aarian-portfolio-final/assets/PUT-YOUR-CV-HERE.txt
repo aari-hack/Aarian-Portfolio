@@ -1,7 +1,0 @@
-Place your CV in this folder with this exact name:
-
-    Aarian-Kumar-CV.pdf
-
-The "Download CV" button in the hero links to assets/Aarian-Kumar-CV.pdf.
-To use a different name, change CONFIG.cvPath at the top of script.js.
-You can delete this text file afterwards.
