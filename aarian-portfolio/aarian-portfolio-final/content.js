@@ -44,7 +44,7 @@ const SITE = {
     ["building","ERP & Business Software","Stock, sales and records unified, so decisions rest on real numbers."],
     ["bot","AI Agents & Automation","Tireless agents and n8n workflows that take over the routine."],
     ["cart","Websites & E-commerce","WordPress sites and Shopify stores designed to turn visitors into customers."],
-    ["printer","Branding & Print","A cohesive identity, from logo to print to on-site pasting."],
+    ["printer","Branding & Print","A cohesive identity, from logo to print to on-site installation."],
     ["video","Video Production","Reels, weddings and brand films, shot and edited with intent."]
   ],
   nav: ["About","Skills","Journey","Projects","Services","Contact"],
