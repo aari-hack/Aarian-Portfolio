@@ -33,7 +33,7 @@ const SITE = {
     ["GWS The Learning Hub","Education platform","https://gwsthelearninghub.pk/","hub"],
     ["Fair Time Skincare","Shopify store","https://fairtimeskincare.com/","fairtime"],
     ["SSD Raja Rice Mills","Corporate website","https://ssdrajaricemills.com/","rice"],
-    ["Online Voting System","Online polling built with ASP.NET MVC and MySQL","","","Web application"],
+    ["Online Voting System","Online polling built with ASP.NET MVC and PostgreSQL","","","Web application"],
     ["Car Rental Management System","Complete rental software with a Java Swing interface","","","Desktop application"],
     ["Employee Salary Prediction","Python model trained to predict pay from experience and more","","","AI & machine learning"],
     ["NexHire AI","AI recruitment platform","","","Coming soon"]
