@@ -117,7 +117,6 @@ const $ = (s, c = document) => c.querySelector(s), $$ = (s, c = document) => [..
 const esc = (s = "") => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const ico = n => FILLED[n] ? `<svg class="ico fill" viewBox="0 0 24 24" aria-hidden="true">${FILLED[n]}</svg>` : `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${ICONS[n] || ICONS.code}</svg>`;
 const logo = (k, f) => DEV[k] ? `<i class="dev devicon-${DEV[k]}" aria-hidden="true"></i>` : ico(f);
-let still = false;
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const ext = u => /^http/.test(u) ? ' target="_blank" rel="noopener noreferrer"' : "";
 const put = (s, html) => { const e = $(s); if (e) e.innerHTML = html; };
@@ -132,7 +131,7 @@ const enter = (sel, frames, o = {}) => {
   }), { rootMargin: "0px 0px -6% 0px" });
   $$(sel).forEach(e => io.observe(e));
 };
-const rotate = (el, swap) => { let i = 0; if (!calm) setInterval(() => { if (still) return; i = (i + 1) % SITE.words.length; swap(el, SITE.words[i]); }, 2600); };
+const rotate = (el, swap) => { let i = 0; if (!calm) setInterval(() => { i = (i + 1) % SITE.words.length; swap(el, SITE.words[i]); }, 2600); };
 const toast = m => { const t = $("#toast"); t.textContent = m; t.classList.add("on"); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove("on"), 2800); };
 const wire = () => { // menu, copy, CV, filters
   const mb = $("#menu"), nav = $("#nav");
@@ -148,7 +147,6 @@ const wire = () => { // menu, copy, CV, filters
     b.addEventListener("pointerleave", () => pk.classList.remove("on"));
   });
   /* one switch that stops every looping animation */
-  const ps = $("#pause"); ps.onclick = () => { still = !still; document.documentElement.classList.toggle("still", still); ps.setAttribute("aria-pressed", still); ps.textContent = still ? "Play motion" : "Pause motion"; };
   /* moving strips speed up with scroll and settle again */
   let ly = scrollY, v = 0; const strips = () => $$(".strip ul").flatMap(u => u.getAnimations()); let st;
   if (!calm) setInterval(() => { st ||= strips(); v += (Math.min(9, Math.abs(scrollY - ly) / 14) - v) * .25; ly = scrollY; st.forEach(a => a.playbackRate = 1 + v); }, 60);

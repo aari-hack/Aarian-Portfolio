@@ -11,7 +11,7 @@ $$('.fl').forEach((f,n)=>f.innerHTML=['{ }','</>','=>','( )','#','&&','[ ]','::'
 {const cn=$('.cn');let i=0;cn.innerHTML=tkI(TK[0]);cn.addEventListener('animationiteration',()=>{i=(i+1)%TK.length;cn.innerHTML=tkI(TK[i])})}
 /* small terminal above the name */
 {const R=[['dotnet new webapp','Project created'],['n8n start','Workflow running'],['python train.py','Model trained'],['git push','Everything up to date']],tl=$('#tl'),to=$('#to');let r=0,k=0,w=0;tl.textContent=R[0][0];to.textContent=R[0][1];
-if(!calm){tl.textContent=to.textContent='';setInterval(()=>{if(still||document.hidden)return;if(w){w--;return}const[a,b]=R[r];if(k<a.length){tl.textContent=a.slice(0,++k);if(k===a.length)w=5}else if(!to.textContent){to.textContent=b;w=24}else{to.textContent=tl.textContent='';k=0;r=(r+1)%R.length}},85)}}
+if(!calm){tl.textContent=to.textContent='';setInterval(()=>{if(document.hidden)return;if(w){w--;return}const[a,b]=R[r];if(k<a.length){tl.textContent=a.slice(0,++k);if(k===a.length)w=5}else if(!to.textContent){to.textContent=b;w=24}else{to.textContent=tl.textContent='';k=0;r=(r+1)%R.length}},85)}}
 
 put('#bg',"A developer's logic with a designer's eye.");put('#ab',about());
 put('#sk',S.skills.map(([g,n,it])=>`<div class="sk"><div><h3>${esc(g)}</h3><p>${esc(n)}</p></div><ul>${it.map(([t,k,f])=>`<li>${logo(k,f)}${esc(t)}</li>`).join('')}</ul></div>`).join(''));
@@ -50,11 +50,11 @@ const step=()=>{const t=tgt();cur+=(t-cur)*.13;if(Math.abs(t-cur)<1)cur=t;draw()
 addEventListener('scroll',()=>{if(!run){run=true;requestAnimationFrame(step)}},{passive:true});
 const lro=new ResizeObserver(()=>lay());lro.observe($('main'));document.fonts.ready.then(lay);
 /* data packets keep running along the finished part of the wire */
-const pack=t=>{if(!still){const gap=520,o=(t/1000*260)%gap,n=Math.ceil(cur/gap)+1;let a='0 '+0;const s=[];for(let i=0;i<n;i++){const x=i*gap+o;if(x+34<cur)s.push(x)}let q=0;a='';s.forEach(x=>{a+=`${a?'':'0 '}${x-q} 34 `;q=x+34});w2.style.strokeDasharray=(a||'0 ')+(L+9)}requestAnimationFrame(pack)};if(!calm)requestAnimationFrame(pack);else w2.remove();
+const pack=t=>{const gap=520,o=(t/1000*260)%gap,n=Math.ceil(cur/gap)+1;let a='0 '+0;const s=[];for(let i=0;i<n;i++){const x=i*gap+o;if(x+34<cur)s.push(x)}let q=0;a='';s.forEach(x=>{a+=`${a?'':'0 '}${x-q} 34 `;q=x+34});w2.style.strokeDasharray=(a||'0 ')+(L+9);requestAnimationFrame(pack)};if(!calm)requestAnimationFrame(pack);else w2.remove();
 /* kinetic name: a weight wave rolls through the letters */
 $$('h1 span').forEach((s,k)=>s.innerHTML=[...s.textContent].map((c,i)=>`<i style="animation-delay:${(i+k*2)*.14-6}s">${c}</i>`).join(''));
 /* wireframe globe */
-const gc=$('#globe'),gx=gc.getContext('2d');const globe=t=>{if(!still||!globe.d){globe.d=1;gx.clearRect(0,0,320,320);gx.lineWidth=3;gx.strokeStyle='#0c0c0e';const R=150,a=t/2600;const ln=f=>{gx.beginPath();for(let i=0;i<=48;i++){const[x,y,z]=f(i/48);const Y=y*.92-z*.38;i?gx.lineTo(160+x*R,160+Y*R):gx.moveTo(160+x*R,160+Y*R)}gx.stroke()};for(let m=0;m<6;m++)ln(k=>{const u=k*2*Math.PI,l=a+m*Math.PI/6;return[Math.sin(u)*Math.cos(l),Math.cos(u),Math.sin(u)*Math.sin(l)]});for(let p=-2;p<3;p++)ln(k=>{const u=k*2*Math.PI,h=p/3,r=Math.sqrt(1-h*h);return[r*Math.cos(u),h,r*Math.sin(u)]})}if(!calm)requestAnimationFrame(globe)};globe(0);
+const gc=$('#globe'),gx=gc.getContext('2d');const globe=t=>{gx.clearRect(0,0,320,320);gx.lineWidth=3;gx.strokeStyle='#0c0c0e';const R=150,a=t/2600;const ln=f=>{gx.beginPath();for(let i=0;i<=48;i++){const[x,y,z]=f(i/48);const Y=y*.92-z*.38;i?gx.lineTo(160+x*R,160+Y*R):gx.moveTo(160+x*R,160+Y*R)}gx.stroke()};for(let m=0;m<6;m++)ln(k=>{const u=k*2*Math.PI,l=a+m*Math.PI/6;return[Math.sin(u)*Math.cos(l),Math.cos(u),Math.sin(u)*Math.sin(l)]});for(let p=-2;p<3;p++)ln(k=>{const u=k*2*Math.PI,h=p/3,r=Math.sqrt(1-h*h);return[r*Math.cos(u),h,r*Math.sin(u)]});if(!calm)requestAnimationFrame(globe)};globe(0);
 if(!calm){
   const up=(s,d)=>$(s).animate([{clipPath:'inset(0 0 100% 0)',transform:'translateY(38%)'},{clipPath:'inset(0 -10% -10% 0)',transform:'none'}],{duration:760,delay:d,easing:'cubic-bezier(.16,1,.3,1)',fill:'backwards'});
   up('h1 span:first-child',80);up('h1 span:last-child',190);
